@@ -17,3 +17,4 @@ set maxyrapbonia = 3.0d0
 generate g g > cc~(3S11)  cc~(3S11) bb~(3S18)
 launch
 exit
+
